@@ -2,11 +2,15 @@
 
 ## 1. 本地开发（Docker，推荐）
 
+从仓库根目录复制配置，在 `.env` 中填写模型服务地址和密钥，再启动服务。
+
 ```bash
-cd program
-cp .env.example .env     # 填写密钥
-docker compose up --build
+cp .env.example .env
+# 配置 .env 后执行
+docker compose up --build -d
 ```
+
+在 [localhost:8080](http://localhost:8080) 打开前端。首次运行可执行 `make seed` 和 `make ingest`，分别初始化基础数据和导入示例文档。
 
 ## 2. 生产部署（K8s）
 
