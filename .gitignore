@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+web/dist/
+.npm-cache/
+.next/
+out/
+
+# Env / secrets
+.env
+.env.local
+*.pem
+
+# Data / runtime
+data/
+volumes/
+chroma_data/
+*.log
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Local originals with personal data or sign-in screenshots
+/.local-only/
+/department_files/中法学院/开题答辩分组安排.docx
+/department_files/中法学院/心理测评操作说明.pdf
+
+# Machine-specific environment files
+.env.*
+!.env.example
